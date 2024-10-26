@@ -46,6 +46,6 @@ function dd( $data ) {}
 * @param array $contents Collection of debug data.
 */
 add_filter( 'wp_debugger_contents', function( array $contents ) {
-  return $content;
+  return $contents;
 });
 ```
